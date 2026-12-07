@@ -2,6 +2,10 @@
 
 # Laravel Go GDPR Vendors
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-gdpr-vendors?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-gdpr-vendors/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-gdpr-vendors/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-gdpr-vendors/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-gdpr-vendors?style=flat-square)](LICENSE.md)
+
 GDPR vendor register for [Laravel for Go](https://go.laravel.com): the third parties you share personal data with, their processor contracts (Art. 28), transfers outside the EEA (Chapter V), periodic reviews and offboarding (Art. 28(3)(g)). `Issues` tells what each vendor still owes.
 
 Go port of [jeffersongoncalves/laravel-gdpr-vendors](https://github.com/jeffersongoncalves/laravel-gdpr-vendors).
